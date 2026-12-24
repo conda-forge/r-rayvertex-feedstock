@@ -3,7 +3,7 @@
 
 package:
   name: r-rayvertex
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 699a84b4a30183f0bd8f12e650ea8db585a04deab4133d4122ba58e44bb525dd
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
